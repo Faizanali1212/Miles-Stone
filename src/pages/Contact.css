@@ -1,0 +1,23 @@
+/* src/pages/Contact.css */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #fff;
+  padding: 30px;
+  border: 1px solid #e0e0e0;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.contact-info p {
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}

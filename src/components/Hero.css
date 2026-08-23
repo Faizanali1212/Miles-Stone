@@ -1,0 +1,69 @@
+/* src/components/Hero.css */
+.hero-container {
+  position: relative;
+  min-height: 60vh;
+  max-height: 800px;
+  height: 70vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--dark-bg);
+}
+
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  color: var(--text-light);
+  max-width: 850px;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.hero-content h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 4vw, 2.8rem);
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.hero-content p {
+  font-size: clamp(0.85rem, 2vw, 1.1rem);
+  letter-spacing: 0.5px;
+  margin-bottom: 25px;
+  color: #e0e0e0;
+}
+
+@media (max-width: 480px) {
+  .hero-container {
+    height: 60vh;
+    min-height: 400px;
+  }
+}
